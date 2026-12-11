@@ -1,0 +1,20 @@
+{
+"deck": {
+"id": "memory",
+"title": "Memory"
+},
+"cards": [
+{
+"id": "b103",
+"deck": "memory",
+"q": "Volatile vs non-volatile memory: what's the difference, and which technologies fall in each?",
+"a": "Volatile (loses data without power): SRAM (CPU/GPU cache); DRAM (DDR, LPDDR, GDDR); HBM (a type of stacked DRAM).\n\nNon-volatile (retains data without power): ROM / NOR flash (firmware); NAND flash / SSD (electronic storage); HDD (magnetic disk storage); tape (magnetic archival storage).",
+"note": "Volatile memory is where work happens; non-volatile is where data is kept. See also the RAM deck.",
+"tags": [
+"Memory"
+],
+"img": "memory-tree",
+"alt": "Memory tree: volatile memory (SRAM, DRAM, HBM) versus non-volatile memory (ROM/NOR flash, NAND flash/SSD, HDD, tape)"
+}
+]
+}

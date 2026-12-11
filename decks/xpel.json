@@ -1,0 +1,78 @@
+{
+"deck": {
+"id": "xpel",
+"title": "XPEL"
+},
+"cards": [
+{
+"id": "b73",
+"deck": "xpel",
+"q": "What is XPEL's go-to-market model?",
+"a": "B2B2C: XPEL sells through businesses (installers, distributors, dealers) but builds its brand with the end consumer.",
+"note": "FY2025.",
+"tags": [
+"XPEL"
+]
+},
+{
+"id": "b74",
+"deck": "xpel",
+"q": "How much of XPEL's revenue comes through independent installers and distributors?",
+"a": "51% through independent installers; 16% through third-party distributors (FY2025).",
+"note": "Together 67%. The remaining third comes through other channels, not broken out in these notes.",
+"tags": [
+"XPEL"
+]
+},
+{
+"id": "b75",
+"deck": "xpel",
+"q": "How does XPEL recruit and support its installers?",
+"a": "DAP software, training, marketing support and customer referrals.",
+"note": "This support is what ties installers to XPEL film rather than competitors.",
+"tags": [
+"XPEL"
+]
+},
+{
+"id": "b76",
+"deck": "xpel",
+"q": "How does XPEL create consumer demand?",
+"a": "Sponsorships and brand advertising aimed at consumers.",
+"note": "Consumer pull is the B2C half of the B2B2C model.",
+"tags": [
+"XPEL"
+]
+},
+{
+"id": "b77",
+"deck": "xpel",
+"q": "Where is XPEL's growth increasingly targeted, and how does it expand internationally?",
+"a": "Mainstream car dealerships and OEMs. Internationally, it enters through distributors and selectively acquires them.",
+"note": "",
+"tags": [
+"XPEL"
+]
+},
+{
+"id": "b78",
+"deck": "xpel",
+"q": "How many company-owned installation centers does XPEL have, and what does it spend on sales and marketing?",
+"a": "34 company-owned installation centers. Sales and marketing spend was $51.1M, 10.7% of revenue (FY2025).",
+"note": "FY2025 revenue was $476M.",
+"tags": [
+"XPEL"
+]
+},
+{
+"id": "b79",
+"deck": "xpel",
+"q": "XPEL industry structure and investment thesis: what are the key numbers?",
+"a": "FY2025: revenue $476M, gross margin 42.2%, EBIT $63M (13.2% margin), EPS $1.85.\n\nIndustry (Alta Fox, Mar 2026): US PPF penetration 5%; retail TAM $2bn, wholesale TAM ~$400M. Shares: XPEL 35%, Eastman 25%, 3M 15%. Average install $2,500; film is 20% of retail price; XPEL commands an estimated 20% retail premium.\n\nManagement targets by end-2028: low-double-digit organic growth, 52–54% gross margin, 24–28% EBIT margin.\n\nAlta Fox FY2028 EPS bear/base/bull: $2.35 / $4.14 / $5.49; price targets $40 / $84 / $140.\n\nMonitor: manufacturing execution and dealership penetration.",
+"note": "Wholesale TAM = 20% film share × $2bn retail. Price targets imply ~17x / ~20x / ~25x FY2028 EPS. The margin targets roughly double EBIT margin, so the thesis rests on execution.",
+"tags": [
+"XPEL"
+]
+}
+]
+}

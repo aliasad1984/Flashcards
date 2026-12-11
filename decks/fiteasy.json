@@ -1,0 +1,210 @@
+{
+"deck": {
+"id": "fiteasy",
+"title": "FitEasy"
+},
+"cards": [
+{
+"id": "b81",
+"deck": "fiteasy",
+"q": "FitEasy (212A), December 2026",
+"a": "",
+"note": "Base royalty run-rate: 327k × ¥500 × 12 ≈ ¥1.96bn a year, about 56% of guided EBIT (gross, before costs). Roughly 1,000 members per store. The recurring share of profit is the number to track for the variant perception.",
+"tags": [
+"FitEasy"
+],
+"img": "fiteasy-summary",
+"alt": "FitEasy (212A) December 2026 summary: valuation, operations, thesis, variant perception, key unknown and thesis breaker"
+},
+{
+"id": "b82",
+"deck": "fiteasy",
+"q": "1. Franchise share: what share of FitEasy's stores and members is franchised?",
+"a": "92% of stores and 91% of members. Own stores have been held at ~23–25 since 2024 (cap ~30), so all growth is franchise growth. The royalty stream is what scales.",
+"note": "",
+"tags": [
+"FitEasy"
+],
+"img": "fiteasy-1",
+"alt": "FitEasy table: Franchise share"
+},
+{
+"id": "b83",
+"deck": "fiteasy",
+"q": "2. Members per store vs the model: how far above the franchise model are mature stores?",
+"a": "1.5x: ~1,059 members vs the 700 the model assumes. The network average (~1,000) is pulled down by new stores. Franchisee returns beat the brochure, so franchisees keep opening.",
+"note": "",
+"tags": [
+"FitEasy"
+],
+"img": "fiteasy-2",
+"alt": "FitEasy table: Members per store vs the model"
+},
+{
+"id": "b84",
+"deck": "fiteasy",
+"q": "3. Royalty run-rate: what are annual royalties, and what share of the member fee does FitEasy take?",
+"a": "¥1.78bn a year; 7% of the fee. Flat per member, not a % of sales, and fees are frozen, so royalties grow only by adding members.",
+"note": "",
+"tags": [
+"FitEasy"
+],
+"img": "fiteasy-3",
+"alt": "FitEasy table: Royalty run-rate"
+},
+{
+"id": "b85",
+"deck": "fiteasy",
+"q": "4. One-off revenue share: what share of revenue disappears if openings stop?",
+"a": "48%. Half of revenue is one-off and tied to openings. It belongs in the growth premium, not the floor.",
+"note": "",
+"tags": [
+"FitEasy"
+],
+"img": "fiteasy-4",
+"alt": "FitEasy table: One-off revenue share"
+},
+{
+"id": "b86",
+"deck": "fiteasy",
+"q": "5. Revenue mix trend: what does the falling build-out share tell you?",
+"a": "The recurring share is rising (members +44%, faster than openings), so earnings quality is improving. Track it every quarter: a rising recurring share means a more durable floor.",
+"note": "",
+"tags": [
+"FitEasy"
+],
+"img": "fiteasy-5",
+"alt": "FitEasy table: Revenue mix trend"
+},
+{
+"id": "b87",
+"deck": "fiteasy",
+"q": "6. Franchisee payback: how long, and how does it compare?",
+"a": "2.2-year payback, ~46% cash-on-cash. Better than McDonald's/KFC (3–4 years), close to Jersey Mike's, behind Wingstop. This is the company's own brochure. Red flag: payback above 3 years.",
+"note": "",
+"tags": [
+"FitEasy"
+],
+"img": "fiteasy-6",
+"alt": "FitEasy table: Franchisee payback"
+},
+{
+"id": "b88",
+"deck": "fiteasy",
+"q": "7. Valuation snapshot: market cap, P/E and EV/EBIT at ¥2,761?",
+"a": "¥46.1bn market cap; 18.6x P/E; EV ¥43.7bn at 12.5x EBIT. Close to the only domestic take-private comp, Fast Fitness Japan (Anytime Fitness), at ~13x EBIT.",
+"note": "Net cash checked against the Q3 FY26 balance sheet (31 Jul 2026): cash ¥2,638m − bonds ¥175m − borrowings ¥101m ≈ ¥2.36bn. Replaces the earlier unverified ~¥4bn.",
+"tags": [
+"FitEasy"
+],
+"img": "fiteasy-7",
+"alt": "FitEasy table: Valuation snapshot"
+},
+{
+"id": "b89",
+"deck": "fiteasy",
+"q": "8. Floor value: what is FitEasy worth with no growth?",
+"a": "~¥1,230 per share (range ~¥900–1,600): recurring EBIT ~¥2.0bn, taxed, at 13x, plus ¥2.36bn net cash.",
+"note": "Estimate; the SG&A split is unverified. Net cash updated to ¥2.36bn (was ~¥4bn, floor ~¥1,300). Cash includes franchisee deposits received, up ¥497m in 9M, which are owed back, so the true cushion is a little lower. Guaranteed franchisee leases would lower the floor further.",
+"tags": [
+"FitEasy"
+],
+"img": "fiteasy-8",
+"alt": "FitEasy table: Floor value"
+},
+{
+"id": "b90",
+"deck": "fiteasy",
+"q": "9. Growth premium: how much of the price is a bet on growth?",
+"a": "~¥1,530, or 55% of the price. Over half your money pays off only if openings continue.",
+"note": "Updated for net cash of ¥2.36bn (was ¥1,461, 53%).",
+"tags": [
+"FitEasy"
+],
+"img": "fiteasy-9",
+"alt": "FitEasy table: Growth premium"
+},
+{
+"id": "b91",
+"deck": "fiteasy",
+"q": "10. Value of one year of growth: what are ~100 openings worth per share?",
+"a": "~¥370 per share: ~¥327 from royalties and ~¥38 from build-out profit. About 90% of the value is royalties.",
+"note": "",
+"tags": [
+"FitEasy"
+],
+"img": "fiteasy-10",
+"alt": "FitEasy table: Value of one year of growth"
+},
+{
+"id": "b92",
+"deck": "fiteasy",
+"q": "11. Implied runway: how many years of openings does the price assume?",
+"a": "~4.1 years undiscounted (~5 at 10%), i.e. ~100 openings a year to ~2030. Even 1,000 stores is ~7 years of openings, so the upside lies beyond 2030.",
+"note": "Updated for net cash of ¥2.36bn (was ~4.0 years).",
+"tags": [
+"FitEasy"
+],
+"img": "fiteasy-11",
+"alt": "FitEasy table: Implied runway"
+},
+{
+"id": "b93",
+"deck": "fiteasy",
+"q": "12. Break-even case: what if FitEasy delivers exactly 4 years of ~100 openings, then stops?",
+"a": "2030 value ≈ ¥2,710 vs ¥2,761 today: ~−2% price return plus ~2% a year in dividends. Dead money. Delivering exactly what's priced in returns roughly the dividend; you profit only if reality beats it.",
+"note": "Updated for net cash of ¥2.36bn (was ≈ ¥2,780, ~0%).",
+"tags": [
+"FitEasy"
+],
+"img": "fiteasy-12",
+"alt": "FitEasy table: Break-even case"
+},
+{
+"id": "b94",
+"deck": "fiteasy",
+"q": "13. Effect of entry price: how many years of growth does each entry price require?",
+"a": "At ¥2,600, ~3.7 years vs ~4.1 at ¥2,761. Every ~¥370 off the price removes one year of required growth. With the lower floor, the old ¥2,550–2,620 entry zone now needs ~3.6–3.8 years; matching the old requirement takes ~¥2,450–2,520.",
+"note": "Updated for net cash of ¥2.36bn. The ~22–25% weighted return for the old entry zone came from your model and needs re-running with the new floor.",
+"tags": [
+"FitEasy"
+],
+"img": "fiteasy-13",
+"alt": "FitEasy table: Effect of entry price"
+},
+{
+"id": "b95",
+"deck": "fiteasy",
+"q": "14. Same-store growth: what is 1 point of existing-store member growth worth in royalties?",
+"a": "~¥13.5m a year: tiny next to ~¥600m from 100 new stores. Same-store growth matters as a signal: members per store → franchisee payback → future openings.",
+"note": "",
+"tags": [
+"FitEasy"
+],
+"img": "fiteasy-14",
+"alt": "FitEasy table: Same-store growth"
+},
+{
+"id": "b96",
+"deck": "fiteasy",
+"q": "15. Founder share sale: what share did the CEO sell, and what does it mean?",
+"a": "13.8% of shares, sold near the highs. A real overhang: the founder is cutting exposure while the price asks you to pay for ~4–5 years of growth.",
+"note": "",
+"tags": [
+"FitEasy"
+],
+"img": "fiteasy-15",
+"alt": "FitEasy table: Founder share sale"
+},
+{
+"id": "b122",
+"deck": "fiteasy",
+"q": "FitEasy numbers to internalize (IR confirmation, 8 December 2026)?",
+"a": "~50%: new openings by existing franchisees.\n12–24 months: to stabilize membership.\n~3%: monthly membership churn.\n¥500: monthly royalty per member (prior research assumption).\n\nNo observed negative regional divergence.",
+"note": "The regional point is management's qualitative assessment, not independently verified cohort data. ~3% monthly churn is roughly 31% a year (an average stay of ~33 months), so stores must keep recruiting to hold membership. Half of openings coming from existing franchisees is a vote of confidence in store economics.",
+"tags": [
+"FitEasy"
+]
+}
+]
+}

@@ -1,0 +1,32 @@
+{
+"deck": {
+"id": "ram",
+"title": "RAM"
+},
+"cards": [
+{
+"id": "b104",
+"deck": "ram",
+"q": "The RAM family: what is each type, and what is it used for?",
+"a": "SRAM (Static RAM): CPU and GPU cache.\nDRAM (Dynamic RAM): main working memory.\nDDR (Double Data Rate): conventional computer RAM.\nLPDDR (Low Power DDR): smartphones and energy-efficient computing.\nGDDR (Graphics DDR): graphics cards.\nHBM (High Bandwidth Memory): high-performance AI accelerators.\n\nDDR, LPDDR, GDDR and HBM are all types of DRAM.",
+"note": "What people usually call RAM is conventional DRAM on the motherboard. SRAM is the odd one out: it is not DRAM.",
+"tags": [
+"RAM"
+],
+"img": "ram-family",
+"alt": "Table of the RAM family: SRAM, DRAM, DDR, LPDDR, GDDR, HBM, with full names and purposes"
+},
+{
+"id": "b105",
+"deck": "ram",
+"q": "What is SRAM, and how does it differ from DRAM?",
+"a": "SRAM is the fastest, smallest memory: the cache built into the CPU/GPU. Each bit sits in a ~6-transistor circuit that holds its value with no refresh, so it answers in ~1 ns. DRAM stores each bit as a leaking charge in 1 transistor + 1 capacitor and must be refreshed constantly. SRAM costs far more per bit, so chips carry MBs of it vs GBs of DRAM. Both lose data without power.",
+"note": "“Static” means no refresh while powered, not non-volatile. Investing angle: SRAM is made by logic foundries (TSMC) as part of the processor, not by memory makers; SRAM cells have barely shrunk at the newest nodes; some AI chips use large on-chip SRAM instead of HBM.",
+"tags": [
+"RAM"
+],
+"img": "sram-vs-dram",
+"alt": "SRAM vs DRAM comparison table: cell, refresh, speed, cost, amount, location, volatility, makers"
+}
+]
+}

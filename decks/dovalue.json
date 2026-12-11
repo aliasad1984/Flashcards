@@ -1,0 +1,140 @@
+{
+"deck": {
+"id": "dovalue",
+"title": "doValue"
+},
+"cards": [
+{
+"id": "b10",
+"deck": "dovalue",
+"q": "doValue manages €131bn of distressed loans (Sep 2026) and collects roughly €4.6bn annualized (based on 9M 2026). Its legacy collection rate is declining (3.8% in 9M 2026 vs. 4.5% in 9M 2025). coeo generates €63m quarterly revenue at a 39% EBITDA margin (Q3 2026). Group EBITDA guidance is €280m (FY2026 midpoint), but net debt is €882m (Sep 2026) and nine-month reported FCF is negative €32.5m (9M 2026). At a share price of €1.88 and approximately €350m market cap (Nov 20, 2026), sustainable annual FCF of €70m (underwriting assumption) implies a 20% yield. The investment depends on converting growing EBITDA into cash while reducing leverage.",
+"a": "",
+"note": "",
+"tags": [
+"DoValue"
+]
+},
+{
+"id": "b11",
+"deck": "dovalue",
+"q": "Four things to monitor:\n\n1. Legacy NPL collections: Watch whether the collection rate stabilizes from 3.8% (9M 2026) and whether new servicing mandates offset GBV runoff.\n\n2. coeo growth and margins: Track quarterly revenue growth, EBITDA margin (39% in Q3 2026), automation productivity and customer diversification.\n\n3. Cash conversion: Reconcile adjusted EBITDA with actual equity FCF after interest, taxes, restructuring and receivables purchases. Look for a sustained recovery from −€32.5m (9M 2026).\n\n4. Deleveraging: Monitor completion of the €120–140m coeo receivables disposal (2026 target) and reduction in leverage from 3.1× (Sep 2026) toward management's 2.4–2.6× year-end target.",
+"a": "",
+"note": "",
+"tags": [
+"DoValue"
+]
+},
+{
+"id": "b12",
+"deck": "dovalue",
+"q": "doValue's balance sheet at 30 June 2026: what does it own, and who funded it?",
+"a": "Total €1,754m on each side.\nOwns: intangibles €937m, financial assets €239m, trade receivables €199m, cash €158m, tax assets €94m, property and other €126m.\nFunded by: bank and bond debt €1,013m, other financial liabilities €122m, payables, tax and other €343m, minority partners €124m, shareholders' equity €152m.",
+"note": "More than half of everything it owns is intangible. Source: H1 2026 results.",
+"tags": [
+"DoValue",
+"balance sheet"
+],
+"img": "dovalue-balance-sheet",
+"alt": "doValue balance sheet at 30 June 2026, drawn to scale"
+},
+{
+"id": "b13",
+"deck": "dovalue",
+"q": "What are doValue's €937m of intangibles, and why do they matter?",
+"a": "The premium paid for doValue Greece, Gardant and coeo above their physical assets: mainly long-term servicing contracts and client relationships. coeo alone lifted intangibles from €634m to €937m in H1 2026.",
+"note": "They can't be sold separately and are worth something only while the contracts keep producing fees. Losing a big contract means a write-down.",
+"tags": [
+"DoValue",
+"balance sheet"
+]
+},
+{
+"id": "b14",
+"deck": "dovalue",
+"q": "How do you get doValue's €855m net debt (June 2026) from the balance sheet?",
+"a": "€1,013m of bank and bond debt minus €158m of cash = €855m. It rose to €882m (3.1x) by September.",
+"note": "Debt: €300m 2030 bond at 7%, €410m 2031 bonds at 5.375%, plus a term loan and revolving credit facility.",
+"tags": [
+"DoValue",
+"balance sheet"
+]
+},
+{
+"id": "b15",
+"deck": "dovalue",
+"q": "What is doValue's tangible equity, and what does it tell you?",
+"a": "About −€660m: equity incl. minorities (€276m) minus intangibles (€937m).",
+"note": "The debt is backed by future fees, not saleable assets. So leverage (debt/EBITDA) is the test that matters, and guidance cuts hurt more than at an asset-rich company.",
+"tags": [
+"DoValue",
+"balance sheet"
+]
+},
+{
+"id": "b16",
+"deck": "dovalue",
+"q": "How much of doValue's €1,013m gross debt is covered by hard assets?",
+"a": "About 59%: cash €158m + financial assets €239m + trade receivables €199m ≈ €596m.",
+"note": "The coeo sale turns ~€133m of financial assets into cash to repay debt: net debt ~€880m → ~€750m (3.1x → ~2.6x).",
+"tags": [
+"DoValue",
+"balance sheet"
+]
+},
+{
+"id": "b17",
+"deck": "dovalue",
+"q": "What are doValue's €124m of minority interests, and why do they matter for per-share value?",
+"a": "Bank partners (BPER, Banco BPM, Eurobank) own stakes in some subsidiaries. They take their share of profits (€5.9m in H1 2026) and dividends (€7m) before anything reaches doValue shareholders.",
+"note": "Almost as large as shareholder equity. Value FCF after minorities: diligence gap 1 in the memo.",
+"tags": [
+"DoValue",
+"balance sheet"
+]
+},
+{
+"id": "b18",
+"deck": "dovalue",
+"q": "Why did doValue's shareholders' equity fall from €194m (Dec 2025) to €152m (June 2026)?",
+"a": "The H1 2026 loss of €21.6m plus the €17.5m dividend.",
+"note": "€152m against €1.75bn of assets: a moderate write-down could erase a large share of book equity. Book value won't anchor the stock.",
+"tags": [
+"DoValue",
+"balance sheet"
+]
+},
+{
+"id": "b19",
+"deck": "dovalue",
+"q": "What is inside doValue's €239m of financial assets (June 2026)?",
+"a": "~€133m coeo receivables book (amortised cost, being sold); ~€70m securitisation notes and fund units (fair value, Level 3 models); ~€35m unexplained.",
+"note": "The end-2025 figure of €424m included €351m of escrowed bond money for the coeo purchase. The June split is an estimate.",
+"tags": [
+"DoValue",
+"balance sheet"
+]
+},
+{
+"id": "b20",
+"deck": "dovalue",
+"q": "What does doValue own in the Cairo securitisations, and what did it pay?",
+"a": "20% of the mezzanine notes (Class B1, ~€300m nominal) and 50.1% of the junior notes (Class C1, ~€1.8bn nominal), bought for €15m in 2020. It also services the €7.5bn of loans.",
+"note": "Payment order: Hercules fees and senior (€2.4bn, Eurobank) first, then mezzanine (€1.5bn), then junior (€3.6bn). Cairo Mezz PLC holds 75% of mezzanine and 44.9% of junior.",
+"tags": [
+"DoValue",
+"balance sheet"
+]
+},
+{
+"id": "b21",
+"deck": "dovalue",
+"q": "How did doValue's and Cairo Mezz PLC's Cairo marks move in 2025?",
+"a": "Opposite directions. doValue wrote one note up €22.3m (€11.7m → €34.1m). Cairo Mezz PLC wrote its notes down €94m (€240m → €146m).",
+"note": "Likely convergence from very different starting marks, not aggression by doValue. Check B1 vs B2 ranking. Treat fair-value gains as one-off income.",
+"tags": [
+"DoValue",
+"balance sheet"
+]
+}
+]
+}

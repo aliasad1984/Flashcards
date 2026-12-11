@@ -1,0 +1,78 @@
+{
+"deck": {
+"id": "itafos",
+"title": "Itafos"
+},
+"cards": [
+{
+"id": "b22",
+"deck": "itafos",
+"q": "Itafos measures everything in tonnes of P₂O₅, the phosphate nutrient content of its fertilizer. Think of it as one unit of product. Conda, its Idaho complex, sells about 345,000 tonnes a year.",
+"a": "",
+"note": "",
+"tags": [
+"Itafos"
+]
+},
+{
+"id": "b23",
+"deck": "itafos",
+"q": "One tonne of P₂O₅ takes about 3.5 tonnes of phosphate rock from Itafos's own mine, about 0.9 tonnes of sulfur (turned into sulfuric acid to dissolve the rock), and about 0.25 tonnes of ammonia (to make MAP fertilizer), plus energy, labor, maintenance and freight. Rock is owned and stable; sulfur and ammonia are bought at market prices.",
+"a": "",
+"note": "",
+"tags": [
+"Itafos"
+]
+},
+{
+"id": "b24",
+"deck": "itafos",
+"q": "One tonne, 2025 vs. Q3 2026 (approximations): selling price rose from about $1,460 to $1,595 (+$135). Sulfur cost rose from about $280 to $635 (+$355). Ammonia rose from about $155 to $165 (+$10). Rock, running costs and freight stayed flat at about $610. Profit per tonne fell from about $415 to $185 (–$230). The company reported about $430 per tonne in 2025, so the model lands close.",
+"a": "",
+"note": "",
+"tags": [
+"Itafos"
+]
+},
+{
+"id": "b25",
+"deck": "itafos",
+"q": "Sulfur is the whole story behind the 2026 profit collapse. Its cost rose about $355 per tonne of product while the selling price rose only about $135. Ammonia barely moved per tonne, and the rock cost didn't change.",
+"a": "",
+"note": "",
+"tags": [
+"Itafos"
+]
+},
+{
+"id": "b26",
+"deck": "itafos",
+"q": "Profit at Itafos is a thin slice of a big number: about $185 of a $1,595 selling price in Q3 2026. That's why small price moves cause huge profit swings. A 10% drop in the fertilizer price (about $160) would wipe out nearly all current profit, and a modest fall in sulfur would roughly double it.",
+"a": "",
+"note": "",
+"tags": [
+"Itafos"
+]
+},
+{
+"id": "b27",
+"deck": "itafos",
+"q": "Itafos's moat is owning its phosphate rock mine. That keeps the ~$610 per tonne bucket of rock and running costs stable. Producers that buy their rock carry a third volatile input on top of sulfur and ammonia.",
+"a": "",
+"note": "",
+"tags": [
+"Itafos"
+]
+},
+{
+"id": "b28",
+"deck": "itafos",
+"q": "Sulfur sensitivity: each tonne of product uses about 0.9 tonnes of sulfur. If sulfur falls from $705 to $450 a tonne and the selling price holds at $1,595, cost falls by about 0.9 × $255 ≈ $230 per tonne. Profit goes from about $185 back to about $415, the 2025 level.",
+"a": "",
+"note": "",
+"tags": [
+"Itafos"
+]
+}
+]
+}

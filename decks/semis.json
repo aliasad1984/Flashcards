@@ -1,0 +1,68 @@
+{
+"deck": {
+"id": "semis",
+"title": "Semis"
+},
+"cards": [
+{
+"id": "b115",
+"deck": "semis",
+"q": "SiC vs GaN: what's the difference, and where does each win?",
+"a": "Both are wide-bandgap materials: tougher than silicon, so they waste less energy as heat when switching power.\n\nSiC (silicon carbide): high voltage and high power, 650V to 10,000V+. The heavy truck. Uses: EV motor inverters, fast chargers, solar inverters, grid gear, data-center power front end. Built on expensive all-SiC wafers. Players: ST, onsemi, Infineon, Wolfspeed, ROHM.\n\nGaN (gallium nitride): very fast switching at low-to-mid voltage, up to ~650V. The sports car. Uses: phone and laptop chargers, compact server power supplies, radar and 5G radio chips. Usually a thin GaN layer on cheap silicon wafers, in existing fabs. Players: Infineon, Navitas, Innoscience, EPC, TI.",
+"note": "The silicon under GaN does no electrical work; it just makes the chip cheap. Thin GaN-on-silicon layers cap out near 650V, which is why SiC keeps the high-voltage jobs. GaN-on-SiC is used for radar because SiC pulls heat away better. Vertical GaN on a pure GaN base is the route to challenging SiC at higher voltage.",
+"tags": [
+"Semis"
+]
+},
+{
+"id": "b116",
+"deck": "semis",
+"q": "1. Cerebras: what does it make, and how is the Wafer-Scale Engine different?",
+"a": "An AI accelerator designer, not a memory maker.\nThe Wafer-Scale Engine (WSE) is a specialized ASIC, not a GPU. It uses almost an entire silicon wafer as one processor instead of cutting it into individual chips, with SRAM spread right beside the compute cores.",
+"note": "WSE-3: 900,000 cores, 44 GB SRAM, 21 PB/s aggregate memory bandwidth, 4 trillion transistors, TSMC 5nm. Keeping data next to compute minimizes data movement.",
+"tags": [
+"Semis",
+"Cerebras"
+],
+"img": "cerebras-wse3",
+"alt": "Cerebras WSE-3 at a glance: wafer-scale ASIC, 900,000 cores, 44 GB SRAM, 21 PB/s, 4 trillion transistors, TSMC 5nm"
+},
+{
+"id": "b117",
+"deck": "semis",
+"q": "2. Cerebras vs Nvidia vs Google/AWS: how do their chips differ?",
+"a": "Nvidia: GPU (Blackwell/Rubin), SRAM + HBM. Edge: versatility, for training and inference.\nCerebras: wafer-scale ASIC (WSE), massive embedded SRAM. Edge: memory bandwidth, for ultra-fast decode.\nGoogle/AWS: conventional ASIC (TPU/Trainium), SRAM + HBM. Edge: optimized for their own AI workloads.",
+"note": "Same question, three answers: flexibility (Nvidia), bandwidth (Cerebras), fit to one owner's workloads (hyperscaler ASICs).",
+"tags": [
+"Semis",
+"Cerebras"
+],
+"img": "cerebras-vs-nvidia-asics",
+"alt": "Table comparing Nvidia, Cerebras and Google/AWS on processor, examples, memory, primary advantage and key strength"
+},
+{
+"id": "b118",
+"deck": "semis",
+"q": "3. Cerebras: what is its edge, its weakness, its fix, and the threat?",
+"a": "Edge: extraordinary memory bandwidth from on-wafer SRAM, so ultra-fast inference, especially decode.\nWeakness: SRAM is expensive, eats silicon area and holds little, so memory capacity is limited.\nFix (CS-6 roadmap): stack an entire DRAM wafer directly on the compute wafer to add capacity.\nThreat: other 3D-DRAM accelerators may give fast-enough inference at lower total cost.",
+"note": "Bandwidth vs capacity is the whole trade-off. CS-6 tries to keep the first while fixing the second.",
+"tags": [
+"Semis",
+"Cerebras"
+]
+},
+{
+"id": "b119",
+"deck": "semis",
+"q": "4. The mental model: how do Nvidia, Cerebras today and Cerebras CS-6 arrange memory, and what is the moat?",
+"a": "Nvidia = GPU + SRAM + HBM.\nCerebras = wafer-scale ASIC + massive SRAM.\nFuture Cerebras = wafer-scale ASIC + SRAM + 3D DRAM.\n\nThe moat is wafer-scale engineering, not SRAM itself. Long-term it must pair extraordinary bandwidth with enough capacity, at economics customers will pay for.",
+"note": "HBM = DRAM stacked beside the processor. 3D DRAM on logic = DRAM stacked directly on top, with dense vertical links and potentially much more bandwidth. For SRAM vs DRAM, see the RAM deck.",
+"tags": [
+"Semis",
+"Cerebras"
+],
+"img": "ai-memory-mental-model",
+"alt": "Mental model table: Nvidia GPU with SRAM and HBM; Cerebras wafer-scale ASIC with massive SRAM; Cerebras CS-6 with SRAM and a 3D DRAM wafer on top"
+}
+]
+}

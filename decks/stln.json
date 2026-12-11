@@ -1,0 +1,68 @@
+{
+"deck": {
+"id": "stln",
+"title": "STLN"
+},
+"cards": [
+{
+"id": "b123",
+"deck": "stln",
+"q": "1. STLN: how many fully diluted shares, and what goes into the count?",
+"a": "Figures: 101.99m common + 19.35m preferred (193,507 preferred × 100, convertible) + ~6.86m warrants struck at $1.198.\n\nCalc: warrants by the treasury method: 6.86m × (1 − 1.198 / 2.91) ≈ 4.0m net new shares. Total: 101.99 + 19.35 + 4.0 ≈ 125.4m.\n\nMeaning: the common-only count (~102m) understates the share base by ~23%. Always add the preferred and in-the-money warrants before computing market cap.",
+"note": "Starling Oncology. Price used: $2.91 (10 Dec 2026 close).",
+"tags": [
+"STLN"
+]
+},
+{
+"id": "b124",
+"deck": "stln",
+"q": "2. At $2.91, what are STLN's market cap and EV?",
+"a": "Figures: 125.4m FD shares; debt = $75m OrbiMed term loan + $5m ABL; cash $36.9m.\n\nCalc: market cap = 125.4m × $2.91 ≈ $365m. Net debt = 80 − 36.9 ≈ $43m. EV ≈ $408m.\n\nMeaning: the debt is small next to market cap. The bigger hidden liability is ~$82m of payables to one wholesaler (93% of cost of sales). Counting the year-to-date payables build as quasi-debt pushes EV toward ~$430m+.",
+"note": "",
+"tags": [
+"STLN"
+]
+},
+{
+"id": "b125",
+"deck": "stln",
+"q": "3. What are STLN's EV/revenue and EV/EBITDA, and why do they tell different stories?",
+"a": "Figures: EV $408m; 2026 revenue guide $650–660m; 2026 adj. EBITDA guide $4–6m.\n\nCalc: 408 / 655 ≈ 0.62x revenue. 408 / 5 ≈ ~80x EBITDA.\n\nMeaning: it looks cheap on revenue but expensive on earnings. ~64% of revenue is drugs passed through the pharmacy at an 18–24% gross margin, and SG&A eats nearly all the gross profit. Bulls quote the revenue multiple; the EBITDA multiple shows what you're paying for today's profit.",
+"note": "",
+"tags": [
+"STLN"
+]
+},
+{
+"id": "b126",
+"deck": "stln",
+"q": "4. What sustainable EBITDA does STLN's $408m EV imply?",
+"a": "Figures: EV $408m; healthcare-services multiples ~13x (ASTH ~14x) and ~18x (author's takeout multiple).\n\nCalc: 408 / 13 ≈ $31m; 408 / 18 ≈ $23m. Today's EBITDA is ~$5m, so the price needs EBITDA to grow ~5–6x.\n\nMeaning: \"pricing in no growth\" is wrong. The market is already paying for most of the growth.",
+"note": "",
+"tags": [
+"STLN"
+]
+},
+{
+"id": "b127",
+"deck": "stln",
+"q": "5. How much of management's 2028 framework is already in STLN's price?",
+"a": "Figures: 2028 framework (Nov 2026 deck): ~20% revenue CAGR, mid-single-digit EBITDA margin, giving ~$870–940m revenue and $35–55m EBITDA. Implied by the price: $23–31m.\n\nCalc: 23–31 / 35–55 ≈ roughly 60–90% of the framework is already paid for.\n\nMeaning: a buyer at $2.91 makes money only if management delivers the 2028 plan. Weighted value ~$4.15 by end-2028 gives ~19%/yr, just under the 20% hurdle. Entry for 20%: ~$2.75. The real test is the 2027 capitation guide (~early Mar 2027): good if ≥$220m signed or imminent, bad if <$180m.",
+"note": "Range check: the extremes run from ~42% (23 / 55) to ~89% (31 / 35); ~60% is the midpoint case (27 / 45).",
+"tags": [
+"STLN"
+]
+},
+{
+"id": "b128",
+"deck": "stln",
+"q": "What does \"capitation\" mean for Starling?",
+"a": "A health insurer has thousands of members. Some of them will get cancer, and treating cancer is expensive and unpredictable. The insurer doesn't want that headache, so it makes Starling an offer:\n\n\"We'll pay you a fixed fee every month for every member, sick or healthy. You handle all their cancer care. Whatever it actually costs is your problem.\"\n\nThink of an all-you-can-eat buffet. The insurer pays the entry fee per person, and Starling runs the kitchen. If people eat less than the fee, Starling keeps the difference. If they eat more, Starling loses money.",
+"note": "",
+"tags": [
+"STLN"
+]
+}
+]
+}

@@ -1,0 +1,72 @@
+{
+"deck": {
+"id": "reverse-valuation",
+"title": "Reverse valuation"
+},
+"cards": [
+{
+"id": "b1",
+"deck": "reverse-valuation",
+"q": "Buy at 48x, exit at 20x after 5 years, target 20% a year. What earnings growth is required?",
+"a": "About 43.0% a year",
+"note": "1.20 × 2.4^(1/5) = 1.20 × 1.191 ≈ 1.430.",
+"tags": []
+},
+{
+"id": "b2",
+"deck": "reverse-valuation",
+"q": "Same deal (48x → 20x, 5 years), but you only want your money back. What earnings growth do you need?",
+"a": "About 19.1% a year",
+"note": "With r = 0, g = 2.4^(1/5) − 1. That growth only offsets the multiple compression.",
+"tags": []
+},
+{
+"id": "b3",
+"deck": "reverse-valuation",
+"q": "Going from 48x to 20x over 5 years creates roughly what annual drag on the share price?",
+"a": "About 16.1% a year",
+"note": "1 − 1/1.191. The drag is 16.1%, but the growth needed to offset it is 19.1%.",
+"tags": []
+},
+{
+"id": "b4",
+"deck": "reverse-valuation",
+"q": "For a 20% return from 48x → 20x over 5 years, by what total factor must earnings grow?",
+"a": "About 5.97x",
+"note": "1.2⁵ ≈ 2.49 for the return, × 2.4 to make up for the multiple. Equal to about 1.43⁵.",
+"tags": []
+},
+{
+"id": "b5",
+"deck": "reverse-valuation",
+"q": "Why is 20% + 19.1% ≈ 39% a wrong estimate for the 48x → 20x case?",
+"a": "The effects compound: 1.20 × 1.191, not 0.20 + 0.191",
+"note": "The cross term (0.20 × 0.191 ≈ 3.8 points) accounts for the gap to 43%.",
+"tags": []
+},
+{
+"id": "b6",
+"deck": "reverse-valuation",
+"q": "If the exit P/E equals the entry P/E, required earnings growth equals…?",
+"a": "The target return",
+"note": "Entry/Exit = 1, so g = r. With a constant multiple, returns track earnings growth one for one.",
+"tags": []
+},
+{
+"id": "b7",
+"deck": "reverse-valuation",
+"q": "Buy at 30x, exit at 20x after 5 years, target 15%. What earnings growth is required?",
+"a": "About 24.7% a year",
+"note": "1.15 × 1.5^(1/5) = 1.15 × 1.0845 ≈ 1.247.",
+"tags": []
+},
+{
+"id": "b8",
+"deck": "reverse-valuation",
+"q": "Buy at 15x, exit at 20x after 5 years, target 15%. What earnings growth is required?",
+"a": "About 8.6% a year",
+"note": "1.15 × 0.75^(1/5) = 1.15 × 0.944 ≈ 1.086. Multiple expansion does part of the work.",
+"tags": []
+}
+]
+}

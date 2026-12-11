@@ -1,0 +1,68 @@
+{
+"deck": {
+"id": "reax",
+"title": "REAX"
+},
+"cards": [
+{
+"id": "b98",
+"deck": "reax",
+"q": "1. REAX earnings snapshot: Q3 EBITDA, 2027 guidance, net debt and valuation?",
+"a": "Pro forma Q3 EBITDA $50M (combined businesses). 2027 EBITDA guidance $175–190M, above the historical baseline. Net debt $416M (Sep 2026). 4.3x 2027 forward EV/EBITDA at $9.92 a share.",
+"note": "With $100M of expected 2027 stock compensation, EBITDA after SBC is only ~$75–90M, so the multiple is ~9–10x on that basis, not 4.3x.",
+"tags": [
+"REAX"
+],
+"img": "reax-1",
+"alt": "REAX earnings snapshot: Q3 EBITDA, 2027 guidance, net debt, forward EV/EBITDA"
+},
+{
+"id": "b99",
+"deck": "reax",
+"q": "2. REAX scorecard: which thesis variables are positive, negative or unproven?",
+"a": "Positive: market-share gains (transactions +17% YoY), cost synergies ($28M actioned vs $30M target), deleveraging ($75M repayment planned in 2027).\nNegative: brokerage unit economics (gross profit per side falling), RE/MAX retention (US agents −5.2% YoY), stock compensation ($100M in 2027).\nUnproven: cash conversion (negative Q3 operating cash flow).\nAttractive: valuation (4.3x forward adj. EBITDA).",
+"note": "Three positives, three negatives, one unproven. Cash conversion decides whether the cheap multiple is real.",
+"tags": [
+"REAX"
+],
+"img": "reax-2",
+"alt": "REAX scorecard against the investment thesis"
+},
+{
+"id": "b100",
+"deck": "reax",
+"q": "3. Real Brokerage: is growth turning into profit?",
+"a": "Q2 → Q3 2026: agents 35,348 → 36,610 (+3.6%); transaction sides 62,380 → 62,738 (+0.6%); brokerage revenue flat at $696M; brokerage adj. EBITDA $28.4M → $26.8M (−5.7%); gross profit per side $890 → $806 (−9.4%), and ~$493 after agent revenue sharing.",
+"note": "Real keeps gaining share, but extra volume isn't turning into proportionate profit. The capped-agent issue remains; seasonality may explain some of the decline.",
+"tags": [
+"REAX"
+],
+"img": "reax-3",
+"alt": "Real Brokerage growth versus economics, Q2 vs Q3 2026"
+},
+{
+"id": "b101",
+"deck": "reax",
+"q": "4. RE/MAX: how is the cash-generating engine doing?",
+"a": "Q2 → Q3 2026: franchise revenue $65.5M → $67.6M; adj. EBITDA $27.2M → $29.4M; margin 41.6% → 43.5%. US agents 47,170 → 46,611; global agents 149,267 → 148,088. Q3 margin: RE/MAX 43.5% vs Real Brokerage 3.8%.",
+"note": "RE/MAX earns more EBITDA ($29.4M) than Real Brokerage ($26.8M) on a tenth of the revenue. Revenue accounting differs, so compare absolute profit, not margins. A declining franchise with successful cost cuts, not yet an organic turnaround.",
+"tags": [
+"REAX"
+],
+"img": "reax-4",
+"alt": "RE/MAX franchise metrics, Q2 vs Q3 2026, and margin comparison"
+},
+{
+"id": "b102",
+"deck": "reax",
+"q": "5. REAX: which five numbers do you monitor every quarter, and which way should they move?",
+"a": "Brokerage gross profit per side: $806, up.\nGP per side after revenue sharing: $493, up.\nRE/MAX US agents: 46,611, stabilize.\nNet debt: $416M, down.\nAnnual stock compensation: $100M (2027E), down.",
+"note": "The first two test Real's unit economics, the third RE/MAX retention, the last two balance-sheet and dilution discipline.",
+"tags": [
+"REAX"
+],
+"img": "reax-5",
+"alt": "REAX five KPIs to monitor each quarter, with baselines and desired direction"
+}
+]
+}

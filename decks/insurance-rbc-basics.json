@@ -1,0 +1,20 @@
+{
+"deck": {
+"id": "insurance-rbc-basics",
+"title": "Insurance RBC basics"
+},
+"cards": [
+{
+"id": "b9",
+"deck": "insurance-rbc-basics",
+"q": "",
+"a": "",
+"note": "",
+"tags": [
+"insurance"
+],
+"img": "rbc",
+"alt": "Insurance RBC Basics: RBC ratio = Total Adjusted Capital ÷ Required Capital (Company Action Level). TAC is what the insurer has; required capital is what it needs. Example: $1,000m ÷ $250m = 400%."
+}
+]
+}

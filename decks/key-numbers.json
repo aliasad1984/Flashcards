@@ -1,0 +1,348 @@
+{
+"deck": {
+"id": "key-numbers",
+"title": "Key numbers"
+},
+"cards": [
+{
+"id": "b39",
+"deck": "key-numbers",
+"q": "CoWoS monthly capacity: 2024 vs 2026 estimate?",
+"a": "35,000 → 130,000 wafers a month, about 3.7x growth",
+"note": "",
+"tags": [
+"AI Infrastructure & Semiconductors"
+]
+},
+{
+"id": "b40",
+"deck": "key-numbers",
+"q": "Sub-7nm epitaxial wafer demand by CY2028 (forecast)?",
+"a": "About 1 million wafers a month",
+"note": "",
+"tags": [
+"AI Infrastructure & Semiconductors"
+]
+},
+{
+"id": "b41",
+"deck": "key-numbers",
+"q": "What wafer diameter does leading-edge chip manufacturing mainly use?",
+"a": "300 mm",
+"note": "",
+"tags": [
+"AI Infrastructure & Semiconductors"
+]
+},
+{
+"id": "b42",
+"deck": "key-numbers",
+"q": "Theoretical surface area of a 300 mm wafer?",
+"a": "About 70,686 mm²",
+"note": "π × 150². Before edge exclusions.",
+"tags": [
+"AI Infrastructure & Semiconductors"
+]
+},
+{
+"id": "b43",
+"deck": "key-numbers",
+"q": "Estimated system ASP of Nvidia NVL576?",
+"a": "About $8.8 million",
+"note": "Working assumption, not confirmed pricing.",
+"tags": [
+"AI Infrastructure & Semiconductors"
+]
+},
+{
+"id": "b44",
+"deck": "key-numbers",
+"q": "One vessel at $30,000/day and 80% utilization: annual revenue?",
+"a": "$8.76 million",
+"note": "30,000 × 365 × 0.80.",
+"tags": [
+"Offshore Energy"
+]
+},
+{
+"id": "b45",
+"deck": "key-numbers",
+"q": "A $1,000/day rate increase across 200 vessels at 80% utilization adds how much annual revenue?",
+"a": "$58.4 million",
+"note": "200 × 365 × 0.80 × 1,000.",
+"tags": [
+"Offshore Energy"
+]
+},
+{
+"id": "b46",
+"deck": "key-numbers",
+"q": "200 vessels at $25,000/day and 80% utilization: annual revenue?",
+"a": "$1.46 billion",
+"note": "200 × 365 × 0.80 × 25,000.",
+"tags": [
+"Offshore Energy"
+]
+},
+{
+"id": "b47",
+"deck": "key-numbers",
+"q": "Utilization 80% → 85% across 200 vessels at $25,000/day adds how much annual revenue?",
+"a": "$91.25 million",
+"note": "200 × 365 × 0.05 × 25,000.",
+"tags": [
+"Offshore Energy"
+]
+},
+{
+"id": "b48",
+"deck": "key-numbers",
+"q": "BLDR adjusted EBITDA, FY2024?",
+"a": "About $2.32 billion",
+"note": "",
+"tags": [
+"US Housing & Builders FirstSource"
+]
+},
+{
+"id": "b49",
+"deck": "key-numbers",
+"q": "BLDR adjusted EBITDA, FY2025?",
+"a": "About $1.58 billion",
+"note": "",
+"tags": [
+"US Housing & Builders FirstSource"
+]
+},
+{
+"id": "b50",
+"deck": "key-numbers",
+"q": "BLDR normalized FCF under the November 2026 thesis?",
+"a": "$700–800 million a year",
+"note": "Estimate.",
+"tags": [
+"US Housing & Builders FirstSource"
+]
+},
+{
+"id": "b51",
+"deck": "key-numbers",
+"q": "US housing starts in 2024?",
+"a": "About 1.37 million units",
+"note": "",
+"tags": [
+"US Housing & Builders FirstSource"
+]
+},
+{
+"id": "b52",
+"deck": "key-numbers",
+"q": "Shopee revenue at $100bn GMV and an 11% take rate?",
+"a": "$11 billion",
+"note": "Illustrative take rate.",
+"tags": [
+"Sea Limited"
+]
+},
+{
+"id": "b53",
+"deck": "key-numbers",
+"q": "Each 100 bps of Shopee take rate on $100bn GMV adds how much revenue?",
+"a": "$1 billion",
+"note": "Before behavioral effects.",
+"tags": [
+"Sea Limited"
+]
+},
+{
+"id": "b54",
+"deck": "key-numbers",
+"q": "Shopee at a 1% EBITDA-to-GMV margin on $100bn GMV?",
+"a": "$1 billion EBITDA",
+"note": "",
+"tags": [
+"Sea Limited"
+]
+},
+{
+"id": "b55",
+"deck": "key-numbers",
+"q": "Monee: 3% annual credit losses on a $5bn average loan book?",
+"a": "$150 million of credit losses",
+"note": "",
+"tags": [
+"Sea Limited"
+]
+},
+{
+"id": "b56",
+"deck": "key-numbers",
+"q": "doValue gross book value under management (Nov 2026 research)?",
+"a": "About €131 billion",
+"note": "",
+"tags": [
+"DoValue"
+]
+},
+{
+"id": "b57",
+"deck": "key-numbers",
+"q": "doValue annualized collections (Nov 2026 research)?",
+"a": "About €4.6 billion",
+"note": "",
+"tags": [
+"DoValue"
+]
+},
+{
+"id": "b58",
+"deck": "key-numbers",
+"q": "€4.6bn annualized collections on €131bn GBV: collection rate?",
+"a": "3.5%",
+"note": "4.6 ÷ 131.",
+"tags": [
+"DoValue"
+]
+},
+{
+"id": "b59",
+"deck": "key-numbers",
+"q": "coeo: €63m quarterly revenue at a 39% EBITDA margin. Quarterly EBITDA?",
+"a": "About €24.6 million",
+"note": "Nov 2026 research.",
+"tags": [
+"DoValue"
+]
+},
+{
+"id": "b60",
+"deck": "key-numbers",
+"q": "doValue: €882m net debt on €280m EBITDA. Net leverage?",
+"a": "About 3.15x",
+"note": "Nov 2026 research.",
+"tags": [
+"DoValue"
+]
+},
+{
+"id": "b61",
+"deck": "key-numbers",
+"q": "Global mined copper production, 2024?",
+"a": "About 23 million tonnes",
+"note": "",
+"tags": [
+"Copper & Aerospace"
+]
+},
+{
+"id": "b62",
+"deck": "key-numbers",
+"q": "Chile copper production, 2024?",
+"a": "About 5.3 million tonnes, 23% of global mine supply",
+"note": "",
+"tags": [
+"Copper & Aerospace"
+]
+},
+{
+"id": "b63",
+"deck": "key-numbers",
+"q": "Sea Limited FY2025: revenue, adjusted EBITDA and net income?",
+"a": "Revenue $22.9bn (+36% YoY)\nAdjusted EBITDA $3.4bn (+75% YoY)\nNet income $1.6bn",
+"note": "",
+"tags": [
+"Sea Limited"
+]
+},
+{
+"id": "b64",
+"deck": "key-numbers",
+"q": "Shopee FY2025: GMV, revenue and adjusted EBITDA?",
+"a": "GMV $127.4bn\nRevenue $16.6bn\nAdjusted EBITDA $881m",
+"note": "EBITDA-to-GMV ≈ 0.69% (881 ÷ 127,400).",
+"tags": [
+"Sea Limited"
+]
+},
+{
+"id": "b65",
+"deck": "key-numbers",
+"q": "Shopee FY2025 take rate and average order value?",
+"a": "Take rate 11.4% (vs 10.8% in 2024)\nAverage order value ≈ $9",
+"note": "Marketplace revenue $14.5bn ÷ GMV $127.4bn.",
+"tags": [
+"Sea Limited"
+]
+},
+{
+"id": "b66",
+"deck": "key-numbers",
+"q": "Monee FY2025: revenue, adjusted EBITDA and loan book?",
+"a": "Revenue $3.8bn\nAdjusted EBITDA $1bn\nOutstanding loan principal $9.2bn (vs $5.1bn at end-2024)",
+"note": "Loan book up ~80% in a year.",
+"tags": [
+"Sea Limited"
+]
+},
+{
+"id": "b67",
+"deck": "key-numbers",
+"q": "Garena FY2025: bookings, revenue and adjusted EBITDA?",
+"a": "Bookings $2.95bn\nRevenue $2.4bn\nAdjusted EBITDA ≈ $1.7bn",
+"note": "EBITDA-to-bookings margin 56.1%.",
+"tags": [
+"Sea Limited"
+]
+},
+{
+"id": "b68",
+"deck": "key-numbers",
+"q": "Kraken Robotics FY2024: revenue, adjusted EBITDA and margins?",
+"a": "Revenue C$91.3m\nAdjusted EBITDA C$20.7m\nGross margin 49%, adjusted EBITDA margin 23%",
+"note": "",
+"tags": [
+"Kraken"
+]
+},
+{
+"id": "b69",
+"deck": "key-numbers",
+"q": "Kraken Robotics 2021–2024: how did revenue and EBITDA margin change?",
+"a": "Revenue C$25.6m → C$91.3m\nAdjusted EBITDA margin 12.6% → 22.7%",
+"note": "Revenue ≈ 3.6x in three years, about 53% a year.",
+"tags": [
+"Kraken"
+]
+},
+{
+"id": "b70",
+"deck": "key-numbers",
+"q": "Kraken Robotics revenue mix (Sep 2025 investor presentation)?",
+"a": "≈70% defense, 30% commercial\n≈70% products, 30% services",
+"note": "",
+"tags": [
+"Kraken"
+]
+},
+{
+"id": "b71",
+"deck": "key-numbers",
+"q": "Kraken Robotics sales pipeline and long-term targets?",
+"a": "Pipeline ≈ C$2bn (Apr 2025) vs C$900m (Feb 2024)\nTargets: 30%+ annual revenue growth, 20–25% EBITDA margins",
+"note": "Pipeline more than doubled in ~14 months.",
+"tags": [
+"Kraken"
+]
+},
+{
+"id": "b72",
+"deck": "key-numbers",
+"q": "Builders FirstSource footprint (2026 research)?",
+"a": "≈565 locations across 43 US states",
+"note": "One of the largest US building products suppliers.",
+"tags": [
+"US Housing & Builders FirstSource"
+]
+}
+]
+}

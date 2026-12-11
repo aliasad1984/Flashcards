@@ -1,0 +1,98 @@
+{
+"deck": {
+"id": "proteins-nautilus",
+"title": "Bio"
+},
+"cards": [
+{
+"id": "b106",
+"deck": "proteins-nautilus",
+"q": "WHAT A PROTEIN IS",
+"a": "- A protein is a molecule: a chain of amino acids folded into a 3D shape.\n- There are 20 kinds of amino acid. A typical protein uses a few hundred of them.\n- The shape decides the job: carrying oxygen, fighting infection, sending signals.",
+"note": "",
+"tags": [
+"Bio"
+]
+},
+{
+"id": "b107",
+"deck": "proteins-nautilus",
+"q": "HOW GENES MAKE PROTEINS",
+"a": "- A gene is a section of DNA holding the instructions for one protein.\n- DNA is the master archive. It stays in the cell's nucleus.\n- The cell copies a gene into RNA, a temporary working copy.\n- The ribosome reads the RNA and joins amino acids in order.\n- The chain folds into a protein. Chemical tags may then be added.\n- Genes = blueprints. Proteins = the machines built from them.",
+"note": "",
+"tags": [
+"Bio"
+]
+},
+{
+"id": "b108",
+"deck": "proteins-nautilus",
+"q": "WHY PROTEINS MATTER",
+"a": "- DNA is mostly fixed from birth: it shows what the body COULD make.\n- Proteins change all the time: they show what the body is DOING now.\n- So proteins can reveal current disease, drug effects and new drug targets.",
+"note": "",
+"tags": [
+"Bio"
+]
+},
+{
+"id": "b109",
+"deck": "proteins-nautilus",
+"q": "HOW MANY PROTEINS",
+"a": "- About 20,000 basic protein types (one per protein-coding gene).\n- Possibly over a million variants (proteoforms), created by chemical tags.\n- Billions of protein molecules in every cell.\n- In blood, the most common protein is ~10 billion times more concentrated than some rare ones, and the rare ones are often the early disease signals.",
+"note": "",
+"tags": [
+"Bio"
+]
+},
+{
+"id": "b110",
+"deck": "proteins-nautilus",
+"q": "WHAT \"MEASURING PROTEINS\" MEANS",
+"a": "- Identifying which proteins are in a sample, and counting how many of each.\n- Proteins are too small to see, so every method works indirectly.\n- Harder than DNA: proteins cannot be copied, and amounts vary hugely.",
+"note": "",
+"tags": [
+"Bio"
+]
+},
+{
+"id": "b111",
+"deck": "proteins-nautilus",
+"q": "OLDER METHODS",
+"a": "- Mass spectrometry: shred proteins, weigh the pieces, work backwards. Loses rare proteins and variants.\n- Antibody tests: like a sniffer dog trained on one item. Excellent for that item, blind to everything else.",
+"note": "",
+"tags": [
+"Bio"
+]
+},
+{
+"id": "b112",
+"deck": "proteins-nautilus",
+"q": "NAUTILUS (NAUT): HOW IT WORKS",
+"a": "1. Places billions of single protein molecules on a chip, each in its own spot.\n2. Washes over a probe that sticks to one small feature and glows.\n3. A camera records which spots lit up.\n4. Repeats with hundreds of different probes.\n5. Each spot's yes/no pattern acts as a barcode that identifies the protein.\n6. Counting spots gives the amount of each protein.",
+"note": "",
+"tags": [
+"Bio"
+]
+},
+{
+"id": "b113",
+"deck": "proteins-nautilus",
+"q": "NAUTILUS: WHERE IT STANDS",
+"a": "- A tools company, not a drug developer.\n- Platform: Voyager. Full commercial launch expected around late 2026.\n- First product: a tau protein assay for Alzheimer's research.\n- Cash runway expected into Q1 2028.\n- Key risks: whether labs adopt it, and cash burn before revenue grows.",
+"note": "",
+"tags": [
+"Bio"
+]
+},
+{
+"id": "b114",
+"deck": "proteins-nautilus",
+"q": "COMPETITION",
+"a": "- Quantum-Si (QSI): closest public rival. Reads proteins piece by piece. New machine Proteus ($425,000) delayed to 2027. Revenue ~$1m in 2026.\n- Private rivals: Encodia, Erisyon, Glyphic Bio, Portal, Oxford Nanopore.\n- Incumbents: Thermo Fisher, Bruker (mass spec); Olink, SomaLogic (antibodies).\n- The big bet: do for proteins what Illumina did for DNA sequencing.",
+"note": "",
+"tags": [
+"Bio"
+]
+}
+]
+}

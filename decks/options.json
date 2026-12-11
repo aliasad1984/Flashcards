@@ -1,0 +1,20 @@
+{
+"deck": {
+"id": "options",
+"title": "Options"
+},
+"cards": [
+{
+"id": "b120",
+"deck": "options",
+"q": "",
+"a": "",
+"note": "",
+"tags": [
+"Options"
+],
+"img": "options-greeks",
+"alt": "When IV is high, large price movements are already priced into the options. Understand the Greeks that matter. Delta: sensitivity to the stock price; as a spread seller you want modest positive net delta. Theta: sensitivity to passage of time; generally positive. Vega: sensitivity to implied volatility; generally negative. Gamma: rate at which delta changes; avoid excessive exposure near expiration."
+}
+]
+}

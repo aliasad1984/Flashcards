@@ -1,0 +1,98 @@
+{
+"deck": {
+"id": "plby",
+"title": "PLBY"
+},
+"cards": [
+{
+"id": "b30",
+"deck": "plby",
+"q": "PLBY capital structure (Nov 2026): price, market cap, debt, cash, net debt?",
+"a": "$1.30/share, ~$153M market cap. $145M financial debt (incl. $16M capitalized PIK), $30M unrestricted cash, so $115M net debt. Plus up to ~$7.4M contingent Fortress repurchase exposure.",
+"note": "Net debt is ~75% of market cap: the equity is a leveraged claim.",
+"tags": [
+"PLBY"
+]
+},
+{
+"id": "b31",
+"deck": "plby",
+"q": "PLBY's enterprise value and EV/EBITDA, before and after SBC?",
+"a": "EV ~$268–275M (with or without the $7.4M Fortress contingency). ~10x TTM adj. EBITDA of $27M; ~13.5–13.8x after TTM SBC of $7.1M (~$20M).",
+"note": "$153M equity + $115M net debt = $268M; add $7.4M = ~$275M. SBC is a real cost: use the after-SBC multiple.",
+"tags": [
+"PLBY"
+]
+},
+{
+"id": "b32",
+"deck": "plby",
+"q": "What does the UTG deal bring PLBY?",
+"a": "$30M of remaining stake-sale proceeds; ~$37M earmarked for debt paydown by Jan 2028; $57M of remaining minimum distributions through 2033, backstopped by UTG.",
+"note": "The backstop is only as good as UTG's health: a monitor item.",
+"tags": [
+"PLBY"
+]
+},
+{
+"id": "b33",
+"deck": "plby",
+"q": "How does PLBY's China JV ownership change?",
+"a": "PLBY owns 83.33% today, falling to 50% by Jan 2028.",
+"note": "Group earnings will shift to minorities or deconsolidation: adjust core EBITDA for future NCI.",
+"tags": [
+"PLBY"
+]
+},
+{
+"id": "b34",
+"deck": "plby",
+"q": "What are the terms of the Byborg royalty?",
+"a": "$20M a year minimum royalty through 2039, plus potential excess royalties.",
+"note": "Long-dated contracted floor, but counterparty-dependent: a monitor item.",
+"tags": [
+"PLBY"
+]
+},
+{
+"id": "b35",
+"deck": "plby",
+"q": "What is Honey Birdette (HB) worth to PLBY?",
+"a": "~$9–10.5M annualized adjusted operating profit (before corporate allocations, after D&A addback); hypothetical exit at $90M, about 9–10x.",
+"note": "A $90M sale would cover most of the $115M net debt.",
+"tags": [
+"PLBY"
+]
+},
+{
+"id": "b36",
+"deck": "plby",
+"q": "What does PLBY's core business earn excluding HB, and does it cover interest?",
+"a": "~$17–19M adj. EBITDA, ~$10–12M after SBC (approximate), before future NCI and deconsolidation adjustments. Annual cash interest is ~$14–15M (indicative).",
+"note": "After SBC, core alone doesn't cover cash interest. 9M26 operating cash flow was −$7.5M.",
+"tags": [
+"PLBY"
+]
+},
+{
+"id": "b37",
+"deck": "plby",
+"q": "When does PLBY's debt mature, and what reduces it before then?",
+"a": "May 2028. Paydown sources: ~$37M of UTG proceeds by Jan 2028, and a potential HB sale (hypothetical $90M).",
+"note": "Refinancing risk is the central equity risk if neither arrives on time.",
+"tags": [
+"PLBY"
+]
+},
+{
+"id": "b38",
+"deck": "plby",
+"q": "Six things to monitor at PLBY?",
+"a": "1. Cash conversion.\n2. SBC.\n3. Organic licensing, net of one-offs and NCI.\n4. Debt reduction or refinancing.\n5. Byborg and UTG health.\n6. Club cash burn.",
+"note": "",
+"tags": [
+"PLBY"
+]
+}
+]
+}

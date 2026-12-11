@@ -1,0 +1,30 @@
+{
+"deck": {
+"id": "kraken",
+"title": "Kraken"
+},
+"cards": [
+{
+"id": "b29",
+"deck": "kraken",
+"q": "LiDAR vs sonar: how do they differ, and which Kraken products use each?",
+"a": "LiDAR uses laser light: best for precise 3D measurements, extremely detailed at close range, but limited in murky water. Kraken products: SeaVision, Voyis, 3D at Depth.\nSonar uses sound waves: best for long-range underwater detection, generally effective in murky water, high resolution possible with advanced sonar. Kraken products: AquaPix, KATFISH.",
+"note": "Both emit energy and measure the returning signal to map their surroundings.",
+"tags": [
+"Kraken"
+],
+"img": "kraken-lidar-sonar",
+"alt": "Table comparing LiDAR and sonar, with Kraken products for each"
+},
+{
+"id": "b121",
+"deck": "kraken",
+"q": "Kraken Robotics (November 2026): business, moat, deal, numbers, valuation and what to monitor?",
+"a": "Business: merchant supplier of underwater sonar, batteries, navigation and communications.\n\nSeaPower moat: solid potting, energy density, qualification and know-how.\n\nCovelya: acquired for C$615M at ~10x EBITDA; ~70% of historical pro forma EBITDA.\n\nNumbers: 2025 pro forma revenue C$362M, EBITDA C$85M. Battery capacity C$200–250M. Product orders C$457M. 2025 legacy cash conversion 6%.\n\nValuation: reference price C$2.79, EV C$1.1B.\n\nMonitor: Anduril insourcing, non-Anduril production orders, Halifax utilization, Covelya organic growth and cash conversion.",
+"note": "EV C$1.1B on C$85M pro forma EBITDA is ~13x. Covelya's ~70% share is ~C$60M of EBITDA, so legacy Kraken is only ~C$25M: the deal made Kraken mostly Covelya. A 6% legacy cash conversion means EBITDA isn't turning into cash yet.",
+"tags": [
+"Kraken"
+]
+}
+]
+}
