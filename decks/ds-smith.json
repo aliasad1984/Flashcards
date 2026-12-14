@@ -1,0 +1,20 @@
+{
+ "deck": {
+  "id": "ds-smith",
+  "title": "DS Smith"
+ },
+ "cards": [
+  {
+   "id": "ds-smith-1",
+   "deck": "ds-smith",
+   "q": "",
+   "a": "",
+   "note": "",
+   "tags": [
+    "DS Smith"
+   ],
+   "img": "ds-smith-baseline.svg?v=1&f=",
+   "alt": "DS Smith — Investment flashcard, December 2026 spin-off baseline. Annual revenue €8bn. 2026 EBITDA €755m. Initial market cap €1.8bn. Initial EV €3.6bn. Cost-saving target €480m. Normalized capex €480m. EBITDA margin today 9.4%. Target EBITDA margin 15%. Thesis: Structural cost reductions and plant consolidation could transform a low-FCF European packaging company into a business generating €300–400m of annual equity FCF. Key KPI: Actual free cash flow after all restructuring, interest, leases and capital expenditure."
+  }
+ ]
+}

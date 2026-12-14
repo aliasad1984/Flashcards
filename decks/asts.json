@@ -1,0 +1,28 @@
+{
+ "deck": {
+  "id": "asts",
+  "title": "ASTS"
+ },
+ "cards": [
+  {
+   "id": "b131",
+   "deck": "asts",
+   "q": "MSS: MOBILE SATELLITE SERVICE",
+   "a": "MSS is a category of use, not a band.\n\nThe ITU does not hand out frequencies to companies. It divides spectrum by service type and allocates bands to those services. National regulators then license inside that.\n\nThe main categories:\n- MSS: satellite to a moving earth station: a handset, a ship, an aircraft.\n- FSS (fixed satellite service): satellite to a dish bolted to a roof or a gateway site. Starlink home internet and AST's feeder links are FSS.\n- BSS: broadcast, satellite TV.\n- IMT / terrestrial mobile: the ordinary cellular allocations the carriers hold.",
+   "note": "",
+   "tags": [
+    "ASTS"
+   ]
+  },
+  {
+   "id": "b132",
+   "deck": "asts",
+   "q": "THE MSS BANDS AND WHO LIVES THERE",
+   "a": "- L-band, around 1.5 to 1.6 GHz: Inmarsat (now Viasat), Thuraya, and Ligado's SkyTerra licence, which is the one AST is trying to get access to through the pending FCC modification.\n- Big LEO, 1.6 and 2.4 GHz: Iridium and Globalstar.\n- S-band / 2 GHz MSS: EchoStar, Omnispace (now Elveo), and now AST and others.",
+   "note": "",
+   "tags": [
+    "ASTS"
+   ]
+  }
+ ]
+}

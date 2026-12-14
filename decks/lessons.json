@@ -1,0 +1,20 @@
+{
+ "deck": {
+  "id": "lessons",
+  "title": "Lessons"
+ },
+ "cards": [
+  {
+   "id": "b130",
+   "deck": "lessons",
+   "q": "",
+   "a": "",
+   "note": "",
+   "tags": [
+    "Lessons"
+   ],
+   "img": "schloss-cpc-1985.svg?v=1&f=",
+   "alt": "Walter Schloss — CPC International (1985). Bought an established consumer food company at 10x earnings and a 5% dividend yield despite revenue declining in three of the preceding five years. Operating margins expanded from 8.5% to 12.9% (1985–1990). EPS compounded at 15% (1985–1999). The stock tripled in four years, excluding dividends. Investment principle: Low expectations + durable business + improving economics + patience."
+  }
+ ]
+}

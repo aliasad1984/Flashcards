@@ -1,0 +1,20 @@
+{
+ "deck": {
+  "id": "gfg",
+  "title": "GFG"
+ },
+ "cards": [
+  {
+   "id": "b129",
+   "deck": "gfg",
+   "q": "",
+   "a": "",
+   "note": "",
+   "tags": [
+    "GFG"
+   ],
+   "img": "gfg-baseline.svg?v=1&f=",
+   "alt": "GFG — Investment flashcard, December 2026 baseline. €0.392 share price | €88m market cap | €51m lease-adjusted EV. €82m September net cash; €45m leases. €18–25m FY2026 EBITDA guidance. €40m EBITDA needed for sustainable FCF breakeven, according to the article. THE ICONIC: €29m EBITDA. Corporate overhead: approximately €22m. Potential Brazilian tax recovery: €30m. Potential equity dilution: 8.6%. Key catalyst: March 3, 2027 expected full-year results. Watch: THE ICONIC NMV growth, consolidated EBITDA, seasonal net cash and capital allocation."
+  }
+ ]
+}
