@@ -1,0 +1,38 @@
+{
+ "deck": {
+  "id": "caching",
+  "title": "Caching"
+ },
+ "cards": [
+  {
+   "id": "caching-1",
+   "deck": "caching",
+   "q": "1. Tokens: what is cached and what isn't",
+   "a": "Input tokens: what you give the AI (prompts, documents, conversation history).\nOutput tokens: what the AI generates.\nUncached input: new input that needs fresh computation.\nCached input: input already processed, so its calculations are reused.\n\nExample: you send a 10,000-token document, then ask a 500-token question.\nSecond request: 10,500 input tokens, of which 10,000 cached and 500 uncached.\nCache hit rate: 10,000 ÷ 10,500 = 95.2%.",
+   "note": "Assumes full reuse. The first time you send the document, all of it is uncached.",
+   "tags": [
+    "Caching"
+   ]
+  },
+  {
+   "id": "caching-2",
+   "deck": "caching",
+   "q": "2. How it works: prefill, decode and the KV cache",
+   "a": "KV cache: the stored Keys and Values of tokens already processed.\nPrefill: reads the input and builds the KV cache. Often compute-intensive.\nDecode: generates the output, using and extending the KV cache. Often memory-intensive.\nCache offloading: moves the KV cache from expensive GPU HBM to CPU DRAM or SSDs.",
+   "note": "",
+   "tags": [
+    "Caching"
+   ]
+  },
+  {
+   "id": "caching-3",
+   "deck": "caching",
+   "q": "3. Why caching matters for AI infrastructure",
+   "a": "Caching replaces repeated computation with memory storage and retrieval.\n\nAgentic AI uses the cache heavily: it keeps re-reading the same documents, instructions and history.\nReported token consumption can grow much faster than compute demand.\nCaching requires memory capacity and efficient data movement.",
+   "note": "This is why HBM, LPDDR, memory connectivity and KV cache offloading matter.",
+   "tags": [
+    "Caching"
+   ]
+  }
+ ]
+}
