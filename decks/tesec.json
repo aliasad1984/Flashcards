@@ -1,0 +1,78 @@
+{
+ "deck": {
+  "id": "tesec",
+  "title": "TESEC"
+ },
+ "cards": [
+  {
+   "id": "tesec-1",
+   "deck": "tesec",
+   "q": "1. Handler vs tester: In H1 FY3/27, TESEC's handler sales were ¥2,557m (+118%) and tester sales ¥565m (−44.5%). What does each machine do, and why did they move in opposite directions?",
+   "a": "- Tester = the brain. It sends electricity through a chip and measures the result (pass / fail / grade). It never touches the chip.\n- Handler = the hands. A robot that feeds each chip to the tester and sorts it into the right bin. It measures nothing.\n- They work as a pair, cabled together on the factory floor.\n- Opposite moves because they serve different cycles. Handlers sold into AI-server power-component lines (booming). Testers are specialised for EV/industrial power chips, where customers cut capex (slump).\n- Meaning: two businesses in two cycles. The bull case needs both up at once.",
+   "note": "",
+   "tags": [
+    "TESEC"
+   ]
+  },
+  {
+   "id": "tesec-2",
+   "deck": "tesec",
+   "q": "2. Handlers are now two-thirds of sales: ¥2,557m of ¥3,803m H1 sales came from handlers. Calculate the share and say what it means for the business.",
+   "a": "- 2,557 ÷ 3,803 ≈ 67%.\n- Handlers face more competition and swing harder with capex than testers, where the value is harder-to-copy measurement know-how.\n- Meaning: today's profits lean on the more volatile, more competitive product. Handler orders at their highest since FY2000 can signal a cycle peak as much as strength.",
+   "note": "",
+   "tags": [
+    "TESEC"
+   ]
+  },
+  {
+   "id": "tesec-3",
+   "deck": "tesec",
+   "q": "3. Which chips TESEC tests: Three chip families: digital (\"brains\"), analog (\"senses/translators\"), power (\"switches/valves\"). Which one does TESEC test?",
+   "a": "- Power chips and simple single-function parts (transistors, diodes, photocouplers).\n- Not digital chips (CPU, GPU, memory, DSP — that is Advantest/Teradyne).\n- Not complex analog ICs (op-amps, data converters).\n- One line: TESEC tests the chips that control electricity, not the chips that think.",
+   "note": "",
+   "tags": [
+    "TESEC"
+   ]
+  },
+  {
+   "id": "tesec-4",
+   "deck": "tesec",
+   "q": "4. Analog vs power vs DSP: Is a power chip an analog chip? Is a DSP an analog chip?",
+   "a": "- Power and analog are cousins (both handle real electricity, not 1s and 0s) but are not the same. Analog handles small, delicate signals; power handles large currents and high voltages.\n- A DSP is digital. It does maths on a signal after an analog chip has turned it into numbers.\n- Chain: analog (sound → numbers) → DSP (crunch) → analog (numbers → sound).",
+   "note": "",
+   "tags": [
+    "TESEC"
+   ]
+  },
+  {
+   "id": "tesec-5",
+   "deck": "tesec",
+   "q": "5. Why discrete transistors survive Moore's Law: Chips pack billions of nanometre transistors you can't test one by one. So how can TESEC test single transistors?",
+   "a": "- Two kinds of transistor:\n1. Inside chips: they shrink (Moore's Law) and are tested as a whole chip.\n2. Discrete: one transistor in its own package, grain-of-rice to fingernail size, sold as a single part. Each is tested individually.\n- Power transistors must stay big to carry high current and voltage and shed heat. A nanometre transistor switching hundreds of volts in an EV inverter would fry.\n- Meaning: TESEC follows the power-electronics market (EVs, chargers, servers, solar), not Moore's Law.",
+   "note": "",
+   "tags": [
+    "TESEC"
+   ]
+  },
+  {
+   "id": "tesec-6",
+   "deck": "tesec",
+   "q": "6. The three building blocks: Define a transistor, a diode and a photocoupler in one line each.",
+   "a": "- Transistor: a switch or volume knob. A small signal controls a bigger current. Big ones (MOSFETs, IGBTs) are power chips.\n- Diode: a one-way valve. Current flows in one direction only (AC→DC in chargers, spike protection, LEDs).\n- Photocoupler: a light bridge. An LED and a sensor pass a signal across a gap with no wire, protecting low-voltage control circuits from high voltage.\n- TESEC's first products (1969) were transistor handlers and testers; photocoupler and power-device machines followed in the 1990s.",
+   "note": "",
+   "tags": [
+    "TESEC"
+   ]
+  },
+  {
+   "id": "tesec-7",
+   "deck": "tesec",
+   "q": "7. The AI link is indirect: TESEC's handler orders rose to ¥3,950m in H1 (+286%) on AI demand. Does TESEC test AI chips?",
+   "a": "- No. It tests the small power components on AI server boards that deliver electricity to the AI chips (MAP handlers for power-control devices).\n- Meaning: demand is AI-capex dependent but one step removed, and may depend on one or a few large overseas customers. Watch whether handler orders repeat at the 26 Jan 2027 Q3 results.",
+   "note": "",
+   "tags": [
+    "TESEC"
+   ]
+  }
+ ]
+}
