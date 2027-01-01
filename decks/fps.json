@@ -1,0 +1,108 @@
+{
+ "deck": {
+  "id": "fps",
+  "title": "FPS"
+ },
+ "cards": [
+  {
+   "id": "fps-1",
+   "deck": "fps",
+   "q": "1. What is a Powertrain Solution?",
+   "a": "A factory-built power module: switchgear, transformers, transfer switches and PDUs pre-wired inside one steel skid or e-House, tested at the factory, trucked to site and hooked up. It replaces assembling separate gear on site. ~40% of FPS's $3.0bn backlog (Jun 2026).\n\nMeaning: the product sells on speed to power for data centres, not on price.",
+   "note": "Figures as of 1 Jan 2027.",
+   "tags": [
+    "FPS"
+   ]
+  },
+  {
+   "id": "fps-2",
+   "deck": "fps",
+   "q": "2. What does it sell, and how custom is it?",
+   "a": "Electrical distribution gear: switchgear, transformers, transfer switches, PDUs, plus Powertrain skids/e-Houses. ~78% engineered-to-order (FY25), >1,500 designs a year, batch size ~15. Breakers, protective devices and fuses are BOUGHT IN (10-K).\n\nMeaning: custom = not a commodity, but 'makes everything from sheet metal to electronics' is false.",
+   "note": "Figures as of 1 Jan 2027.",
+   "tags": [
+    "FPS"
+   ]
+  },
+  {
+   "id": "fps-3",
+   "deck": "fps",
+   "q": "3. End-market split (FY26)?",
+   "a": "Data centres 59%, grid 21%, industrial 10%, other 10%. Backlog is more data-centre-heavy (Powertrain ~40%, neoclouds ~15%). Grid was the soft spot on the Q1 FY27 call.\n\nMeaning: a data-centre play with a grid side business, not a grid-modernisation play.",
+   "note": "Figures as of 1 Jan 2027.",
+   "tags": [
+    "FPS"
+   ]
+  },
+  {
+   "id": "fps-4",
+   "deck": "fps",
+   "q": "4. Backlog $3.0bn (Jun 2026). How many years of revenue is it?",
+   "a": "Vs FY26 revenue $1.42bn: 3.0 / 1.42 = 2.1x. Vs FY27 guide mid $2.55bn: 3.0 / 2.55 = 1.2x. The pitch's '7x' = 3.0 / 0.462 (one quarter) = 6.5x.\n\nMeaning: about one year of visibility, not seven. And from FY27 the company stopped giving a quarterly backlog figure.",
+   "note": "Figures as of 1 Jan 2027.",
+   "tags": [
+    "FPS"
+   ]
+  },
+  {
+   "id": "fps-5",
+   "deck": "fps",
+   "q": "5. Q1 FY27 operating cash flow $136m. How much came from customer deposits?",
+   "a": "Deferred revenue rose $264m to $423m = +$159m. OCF ex deposits = 136 - 159 = about -$20m. FY26 FCF = OCF $109m - capex $116m = about -$7m on ~$323m adj. EBITDA.\n\nMeaning: the cash is customers' money; it reverses if orders slow.",
+   "note": "Figures as of 1 Jan 2027.",
+   "tags": [
+    "FPS"
+   ]
+  },
+  {
+   "id": "fps-6",
+   "deck": "fps",
+   "q": "6. Build the EV at $21.48 (31 Dec 2026).",
+   "a": "Market cap 304.8m fully exchanged shares x $21.48 = ~$6.55bn. + net debt ~$0.40bn + leases $0.12bn + TRA $0.48bn = EV ~$7.55bn. / FY27 adj. EBITDA mid $612m = ~12.3x.\n\nMeaning: the TRA (85% of tax savings to pre-IPO holders) is a debt-like claim of ~7% of the market cap.",
+   "note": "Figures as of 1 Jan 2027.",
+   "tags": [
+    "FPS"
+   ]
+  },
+  {
+   "id": "fps-7",
+   "deck": "fps",
+   "q": "7. Is it really 13.9x forward P/E?",
+   "a": "$21.48 / adj. EPS $1.37 (FY27 guide mid) = 15.7x. Charge SBC (~$0.13/share): 21.48 / 1.24 = ~17x. 13.9x would need 21.48 / 13.9 = $1.55 EPS, above the guide's $1.44 top.\n\nMeaning: cheap-ish for the growth, but not as cheap as the pitch says.",
+   "note": "Figures as of 1 Jan 2027.",
+   "tags": [
+    "FPS"
+   ]
+  },
+  {
+   "id": "fps-8",
+   "deck": "fps",
+   "q": "8. Who is selling, and who is buying?",
+   "a": "Neos Partners (PE sponsor) still ~37%, ~110m shares = ~$2.4bn at $21.48. The May/July 2026 follow-ons' primary proceeds redeemed Neos units (TRA rose $339m to $483m). Insiders bought only ~$1.6m (Nov 2026).\n\nMeaning: a big seller overhang; insider buying is token.",
+   "note": "Figures as of 1 Jan 2027.",
+   "tags": [
+    "FPS"
+   ]
+  },
+  {
+   "id": "fps-9",
+   "deck": "fps",
+   "q": "9. Margin trend and the February test.",
+   "a": "Q1 FY27 gross margin 33.1% vs 34.6%; adj. EBITDA margin 21.9% vs ~23.0% a year ago. FY27 guide (~24%) needs a back-half lift. Q2 FY27 (~mid-Feb 2027) green = margin >= ~23%, backlog $ disclosed again, OCF positive ex deposits.\n\nMeaning: growth is fine; the question is whether scale turns into margin and cash.",
+   "note": "Figures as of 1 Jan 2027.",
+   "tags": [
+    "FPS"
+   ]
+  },
+  {
+   "id": "fps-10",
+   "deck": "fps",
+   "q": "10. Scenario maths to end-2027.",
+   "a": "Bear $10 x 25% = 2.5; base $29 x 50% = 14.5; bull $44 x 25% = 11.0; weighted = $28. From $21.48: 28 / 21.48 = +30%. Bear: 10 / 21.48 = -53%. Entry <= ~$22.5; alert <= ~$18.\n\nMeaning: highest upside of the trio, worst downside.",
+   "note": "Figures as of 1 Jan 2027.",
+   "tags": [
+    "FPS"
+   ]
+  }
+ ]
+}
