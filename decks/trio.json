@@ -1,0 +1,38 @@
+{
+ "deck": {
+  "id": "trio",
+  "title": "TRIO"
+ },
+ "cards": [
+  {
+   "id": "trio-1",
+   "deck": "trio",
+   "q": "24. Where does each sit in a data-centre build?",
+   "a": "STRL = the dirt: site prep and utilities (first on site). FPS = the power equipment: switchgear, transformers, Powertrain skids built in its factories. IESC = inside the building: cabling, electrical, power gear fabrication (later).\n\nMeaning: different jobs, same customer capex, so they fall together: one exposure, one starter at most (with PENG/NBIS).",
+   "note": "Figures as of 1 Jan 2027.",
+   "tags": [
+    "TRIO"
+   ]
+  },
+  {
+   "id": "trio-2",
+   "deck": "trio",
+   "q": "25. The prepayment float each one carries.",
+   "a": "FPS deferred revenue $423m; STRL contract liabilities $917m; IESC contract liabilities $493m. All three were boosted by customers paying ahead.\n\nMeaning: in a capex pause, the float unwinds and cash flow falls faster than earnings, in all three at once.",
+   "note": "Figures as of 1 Jan 2027.",
+   "tags": [
+    "TRIO"
+   ]
+  },
+  {
+   "id": "trio-3",
+   "deck": "trio",
+   "q": "26. Ranking and the decision calendar (1 Jan 2027).",
+   "a": "1) STRL: preferred (management, organic growth, no sponsor/TRA/controller, ~13x) but buy <= ~$250 or on a green guide. 2) FPS: at its entry, +30% weighted, worst downside. 3) IESC: ~9%/yr, alert <= $145. Prints: IESC Q1 FY27 ~early Feb, FPS Q2 FY27 ~mid-Feb, STRL FY26 + 2027 guide ~late Feb. Pick the one starter after all three.",
+   "note": "Figures as of 1 Jan 2027.",
+   "tags": [
+    "TRIO"
+   ]
+  }
+ ]
+}
