@@ -1,0 +1,68 @@
+{
+ "deck": {
+  "id": "iesc",
+  "title": "IESC"
+ },
+ "cards": [
+  {
+   "id": "iesc-1",
+   "deck": "iesc",
+   "q": "18. What does it do?",
+   "a": "Specialty contractor/fabricator working inside buildings. FY26 revenue $4.48bn: Communications $1.69bn (data-centre cabling), Residential $1.22bn, Infrastructure Solutions $0.83bn (custom power gear), C&I $0.80bn; plus DBM structural steel (~$1.5bn TTM) from Oct 2026. Tontine (Gendell) controls ~52%; no earnings calls.\n\nMeaning: later in the build than STRL; controlled company.",
+   "note": "Figures as of 1 Jan 2027.",
+   "tags": [
+    "IESC"
+   ]
+  },
+  {
+   "id": "iesc-2",
+   "deck": "iesc",
+   "q": "19. How much of FY26 margin is peak?",
+   "a": "Segment operating margins FY26 vs FY25: C&I 20.4% vs 10.8%; Communications 17.2% vs 14.6%; Residential 3.3% vs 8.0%. Reverting C&I/Comms/IS: adj. EPS ~$9.6 vs reported $11.34 (-15%). Management itself credited 'quick-turn projects'.\n\nMeaning: the P/E looks low on peak earnings.",
+   "note": "Figures as of 1 Jan 2027.",
+   "tags": [
+    "IESC"
+   ]
+  },
+  {
+   "id": "iesc-3",
+   "deck": "iesc",
+   "q": "20. GAAP net income $540m. How much is not operating?",
+   "a": "$76.6m mark-to-market gain on securities + $28.5m equity-method income = $105m = ~20% of GAAP NI. Company's adj. NI $459.8m / revenue $4.48bn = 10.3% margin (not the ~12% quoted).\n\nMeaning: strip the marks before comparing to peers.",
+   "note": "Figures as of 1 Jan 2027.",
+   "tags": [
+    "IESC"
+   ]
+  },
+  {
+   "id": "iesc-4",
+   "deck": "iesc",
+   "q": "21. Backlog $4.96bn. How much is enforceable?",
+   "a": "$1.47bn is signed LOIs/agreements, not remaining performance obligations. In Infrastructure Solutions only $311m of $1,196m (~26%) is RPO.\n\nMeaning: like STRL, the headline includes work that can still walk.",
+   "note": "Figures as of 1 Jan 2027.",
+   "tags": [
+    "IESC"
+   ]
+  },
+  {
+   "id": "iesc-5",
+   "deck": "iesc",
+   "q": "22. The insider signal.",
+   "a": "CEO Simmes sold 40,000 shares at $156.06 ($6.24m, not 10b5-1) on results day, 20 Nov 2026, after the company had bought back at an average $248. Two directors bought ~$1.1m. An aggregator reports a Nov-Dec cluster buy incl. Gendell (~$850k), unverified.\n\nMeaning: net insider flow was negative when we checked.",
+   "note": "Figures as of 1 Jan 2027.",
+   "tags": [
+    "IESC"
+   ]
+  },
+  {
+   "id": "iesc-6",
+   "deck": "iesc",
+   "q": "23. Valuation and scenario maths at ~$178.",
+   "a": "Market cap 40.3m x 178 = ~$7.2bn. 178 / 11.34 = 15.7x adj.; 178 / 9.6 = ~18.5x margin-reverted. Bear $115 x 30% = 34.5; base $215 x 45% = 96.75; bull $310 x 25% = 77.5; weighted ~$209. 209 / 178 = 1.18 over 2 years = ~9%/yr. Entry <= ~$145.\n\nMeaning: last of the trio.",
+   "note": "Figures as of 1 Jan 2027.",
+   "tags": [
+    "IESC"
+   ]
+  }
+ ]
+}
