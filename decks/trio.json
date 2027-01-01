@@ -33,6 +33,18 @@
    "tags": [
     "TRIO"
    ]
+  },
+  {
+   "id": "trio-4",
+   "deck": "trio",
+   "q": "27. STRL vs IESC vs FPS side by side.",
+   "a": "",
+   "note": "Table added 1 Jan 2027.",
+   "tags": [
+    "TRIO"
+   ],
+   "img": "trio-comparison.svg?v=1&f=",
+   "alt": "Market cap: STRL $8.62bn, IESC $6.71bn, FPS $6.54bn. FY26 revenue*: STRL $4.68bn, IESC $4.48bn, FPS $1.42bn. FY26 revenue growth: STRL 88%, IESC 33%, FPS 89%. FY26 adjusted P/E: STRL 12.9x, IESC 14.8x, FPS 31.6x. FY27 estimated adjusted P/E**: STRL 10.3x, IESC 12.4x, FPS 15.7x. Latest quarterly revenue growth: STRL 127%, IESC 55%, FPS 69%. Business execution track record: STRL Excellent, IESC Strong, FPS Shorter. Financial complexity: STRL Medium, IESC Medium, FPS High."
   }
  ]
 }
