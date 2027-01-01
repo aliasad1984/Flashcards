@@ -1,0 +1,78 @@
+{
+ "deck": {
+  "id": "strl",
+  "title": "STRL"
+ },
+ "cards": [
+  {
+   "id": "strl-1",
+   "deck": "strl",
+   "q": "11. What does it do?",
+   "a": "US site-development contractor: earthwork, grading, utilities for data centres, chip fabs, warehouses (E-Infrastructure = 83% of Q3 2026 revenue), plus CEC electrical (bought Sep 2025), Transportation (Rockies/Arizona) and Building (homebuilder slabs).\n\nMeaning: it prepares the ground first in a data-centre build.",
+   "note": "Figures as of 1 Jan 2027.",
+   "tags": [
+    "STRL"
+   ]
+  },
+  {
+   "id": "strl-2",
+   "deck": "strl",
+   "q": "12. Q3 2026 growth and margin.",
+   "a": "Revenue $1.56bn (+127%, 70% organic); E-Infra operating margin 22.6%; adj. EPS $7.31 vs $5.80 consensus.\n\nMeaning: mostly organic growth (good), but ~23% margins are probably near a peak for site work.",
+   "note": "Figures as of 1 Jan 2027.",
+   "tags": [
+    "STRL"
+   ]
+  },
+  {
+   "id": "strl-3",
+   "deck": "strl",
+   "q": "13. Backlog $6.14bn. What is actually signed?",
+   "a": "Combined $6.14bn - unsigned awards $2.0bn = signed $4.14bn. Signed fell from $4.33bn in June: Q3 book-to-burn 0.9x.\n\nMeaning: the headline overstates visibility; signed backlog growing again is the key 2027 test.",
+   "note": "Figures as of 1 Jan 2027.",
+   "tags": [
+    "STRL"
+   ]
+  },
+  {
+   "id": "strl-4",
+   "deck": "strl",
+   "q": "14. Cash conversion.",
+   "a": "9M 2026 OCF $427m vs net income ~$467m = 0.91x. Contract liabilities (customer prepayments) $917m, ~10% of market cap. In 2023 OCF was 3.5x net income, helped by ~$450m of working-capital inflow.\n\nMeaning: past cash was flattered by prepayments; now below 1x.",
+   "note": "Figures as of 1 Jan 2027.",
+   "tags": [
+    "STRL"
+   ]
+  },
+  {
+   "id": "strl-5",
+   "deck": "strl",
+   "q": "15. Management guidance record.",
+   "a": "2025 initial adj. EPS guide $7.90-8.40 vs actual $10.88 (~+33%). 2026 initial $13.45-14.05 vs now $21.70-21.96 (~+58%). CEO Joe Cutillo since May 2017 after four loss years (2013-16, fixed-price Texas jobs).\n\nMeaning: conservative guiders, but the beats also reflect a demand surge.",
+   "note": "Figures as of 1 Jan 2027.",
+   "tags": [
+    "STRL"
+   ]
+  },
+  {
+   "id": "strl-6",
+   "deck": "strl",
+   "q": "16. Valuation at $282.54 (31 Dec 2026).",
+   "a": "Market cap 31.1m x 282.54 = ~$8.8bn. Adj. EPS ~$21.8: 282.54 / 21.8 = ~13x. GAAP ~$19.3: ~14.6x. FCF ~$420-450m: ~5% yield. Tangible equity only ~$0.27bn (goodwill $628m + intangibles $659m vs equity $1,555m).\n\nMeaning: cheapest of the trio on earnings; no asset floor.",
+   "note": "Figures as of 1 Jan 2027.",
+   "tags": [
+    "STRL"
+   ]
+  },
+  {
+   "id": "strl-7",
+   "deck": "strl",
+   "q": "17. Scenario maths to end-2028.",
+   "a": "Bear $170 x 30% = 51; base $375 x 50% = 187.5; bull $520 x 20% = 104; weighted = ~$343. 343 / 282.54 = 1.21 over 2 years = ~10%/yr (~14-15% on adjusted EPS). Bear -40%. Entry ~$225-250 or a green 2027 guide (~late Feb).\n\nMeaning: best business of the three, not yet at the price.",
+   "note": "Figures as of 1 Jan 2027.",
+   "tags": [
+    "STRL"
+   ]
+  }
+ ]
+}
